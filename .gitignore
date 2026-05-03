@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+ghostread_config.json
+.vscode/
+node_modules/
